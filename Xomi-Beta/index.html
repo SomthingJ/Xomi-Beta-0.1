@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Xomi — Beta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Xomi — Beta</h1>
+  <p class="subtitle">Very early demo. Just one video.</p>
+
+  <video id="videoPlayer">
+    <source src="videos/gameplay.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <div class="controls">
+    <button onclick="playVideo()">Play</button>
+    <button onclick="pauseVideo()">Pause</button>
+  </div>
+
+  <div class="slider-box">
+    <label for="volume">Volume</label><br>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

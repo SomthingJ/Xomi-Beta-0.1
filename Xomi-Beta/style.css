@@ -1,0 +1,45 @@
+body {
+  background: #0f0f14;
+  color: #e8e8e8;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #7CFF8B;
+}
+
+.subtitle {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+video {
+  width: 80%;
+  max-width: 700px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  background: #7CFF8B;
+  border: none;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #9dffac;
+}
+
+.slider-box {
+  margin-top: 15px;
+}
+
+input[type="range"] {
+  width: 200px;
+}
